@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>modelos de caixas</title>
+    <style>
+        h1 {
+            background-color: darkblue;
+            text-align: center;
+            color: white;
+
+            /*height = altura | widht = largura*/
+            height: 100px;
+            width: 300px;
+
+            /*bordas linhas*/
+            border-width: 10px;
+            border-style: solid;
+            border-color: aquamarine;
+
+            padding: 10px 10px 10px 10px; /*simplificação de padding*/
+            /*borda interna
+            padding-top: 10px;
+            padding-right: 10px;
+            padding-bottom: 10px;
+            padding-left: 10px;*/
+
+            margin: 40px 10px 40px 50px; /*simplificação de margin*/
+            /*borda externa
+            margin-top: 20px;
+            margin-right: 20px;
+            margin-bottom: 20px;
+            margin-left: 20px;*/
+            
+            outline: 5px solid cornflowerblue; /*simplificação de outline*/
+            /*outline-width: 5px;
+            outline-style: dashed;
+            outline-color:cadetblue;*/
+        }
+        a {
+            border-width: 0px;
+            border-style: solid;
+            border-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exemplos de caixas box-level</h1>
+    <p>parágrafos tamném são exemplos de box-level, mas os 
+    <a href="@">links são exemplos de inline-level</a> vamos ver como tudo isso funciona.</p>
+</body>
+</html>

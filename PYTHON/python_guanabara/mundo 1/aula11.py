@@ -1,0 +1,1 @@
+print("\033[1;36;30m oi,tudo bem?\033[m")

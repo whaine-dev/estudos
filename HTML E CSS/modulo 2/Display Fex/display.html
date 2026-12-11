@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /*
+        flex-direction: row; (padrão) - os itens são organizados em uma linha, da esquerda para a direita.
+        flex-direction: column; - os itens são organizados em uma coluna, de cima para baixo.
+        
+        flex-wrap: nowrap; (padrão) - os itens não quebram para a próxima linha, mesmo que ultrapassem a largura do contêiner.
+        flex-wrap: wrap; - os itens quebram para a próxima linha quando ultrapassam a largura do contêiner.
+        
+        flex-flow são a junção de flex-direction e flex-wrap, ou seja, a direção e a quebra dos itens dentro do contêiner.
+        O flex é o atalho para definir as propriedades flex-grow, flex-shrink e flex-basis de um item. Ele é usado para controlar o crescimento, encolhimento e a base de um item dentro do contêiner flexível.
+        
+        justify-content: flex-start; (padrão) - os itens são alinhados no início do contêiner.
+        justify-content: flex-end; - os itens são alinhados no final do contêiner.
+        justify-content: center; - os itens são alinhados no centro do contêiner.
+        justify-content: space-between; - os itens são distribuídos com espaço igual entre eles, mas sem espaço nas extremidades.
+        justify-content: space-around; - os itens são distribuídos com espaço igual ao redor deles
+        justify-content: space-evenly; - os itens são distribuídos com espaço igual entre eles, incluindo as extremidades.
+        
+        align-items: flex-start; (padrão) - os itens são alinhados no início do contêiner.
+        align-items: flex-end; - os itens são alinhados no final do contêiner
+        align-items: center; - os itens são alinhados no centro do contêiner. 
+        align-items: stretch; - os itens são esticados para preencher o contêiner, mantendo a proporção original.
+        align-items: baseline; - os itens são alinhados pela linha de base do texto.
+        
+        align-content: flex-start; (padrão) - as linhas de itens são alinhadas no início do contêiner.
+        align-content: flex-end; - as linhas de itens são alinhadas no final do cont
+        aligner-content: center; - as linhas de itens são alinhadas no centro do contêiner.
+        
+        gap: 10px; - define o espaço entre os itens dentro do contêiner flexível. Ele pode ser usado para criar um espaçamento uniforme entre os itens, tanto na direção principal quanto na direção transversal.
+        */
+
+        .conteniner {
+            background-color: rgb(245, 140, 161);
+            height: 600px;
+            width: 600px;
+            padding: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            align-content: center;
+        }
+
+        .item {
+            background-color: brown;
+            margin: 10px;
+            color: white;
+            font-size: 20px;
+            height: 150px;
+            width: 150px;
+            border-radius: 5px;
+        }
+    </style>
+
+<body>
+    <div class="conteniner">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+    </div>
+</body>
+</html>

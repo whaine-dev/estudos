@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grouping tags</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(41, 41, 41);
+            margin: 0px;
+        }
+
+       
+            
+        
+        nav {
+            text-align: right;
+            padding-left: 300px;
+            margin: 10px 10px 10px 10px        
+        }
+
+
+        h1 {
+            color: white;
+        }
+
+        nav > a {
+            text-align: center;
+            display: inline-block;
+            background-color: rgb(39, 42, 124);
+            border-radius: 5px;
+            right: 10px;
+            width: 70px;
+            padding: 1px 5px 1px 1px;
+            margin: 1px;
+            color: white;
+            transition: 0.3s;
+            text-decoration: none;
+        }
+
+        nav > a:hover {
+            text-decoration: underline;
+            transform: translateY(-6px);
+            text-decoration: underline;
+            color: rgb(80, 80, 80);
+        }
+
+        main {
+            background-color: rgb(255, 255, 255);
+            padding: 10px;
+            margin: 0px;
+        }
+        
+        article {
+            box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.451);
+            display: inline-block;
+            background-color: rgb(39, 42, 124);
+            border-radius: 20px 0px 20px 20px;
+            padding: 5px 10px 5px 13px;
+            margin: 10px;
+            transition: 0.3s;
+        }
+
+        article:hover {
+            transform: translateY(-6px);
+        }
+        article > h2 {
+            color: white;
+        }
+
+        p {
+            color: white;
+        }
+        
+
+        footer{ 
+            background-color: rgb(1, 4, 86);
+            padding: 5px;
+            margin: 0px;
+            text-align: center;
+        }
+
+        footer > h3 {
+            background-color: rgb(39, 42, 124);
+            border-radius: 10px;
+            color: white;
+            transition: 0.3;
+            width: auto;
+            margin: 10px 200px 1px 200px
+        }
+        h3:hover {
+            transform: translateY(-6px);
+        }
+
+        div#bola{
+            height: 100px;
+            width: 100px;
+            margin: 10px;
+            background-color: rgb(255, 255, 255);
+            border-radius: 50px;
+            box-shadow: -1px -1px 14px 7px rgb(255, 255, 255);
+        }
+
+        
+    </style>
+</head>
+<body>
+    <header>
+        <script src=" vanta.net.min.js "></script> 
+
+        <h1>Meu sites</h1>
+        <nav>
+            <a href="">Home</a>
+            <a href="">Projetos</a>
+            <a href="">Sobres</a>
+            <a href="">Contatos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="assuntos"></section>
+        <section id="notivias">
+            <article>
+                <h2>Preojeto 1</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro alias quaerat molestias enim! Ducimus eius omnis impedit nesciunt obcaecati, error dolore veritatis consequuntur et ab deserunt quasi numquam facilis eum.</p>
+                <aside>
+                    <p>autor: keven whaine</p>
+                </aside>
+            </article>
+            <article>
+                <h2>Projeto 2</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta corporis dolorum doloribus quaerat facere hic aliquam quasi eius, esse ipsam eos voluptas ducimus magnam iste harum. Perspiciatis unde placeat impedit!</p>
+            </article>
+            <article>
+                <h2>Projeto 3</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ex sint animi delectus culpa. Quae atque exercitationem dicta enim quis deleniti reprehenderit reiciendis veritatis quidem nobis ducimus repudiandae at, cum dolorum!</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <h3>Contados</h3>
+        <h3>Envie seu email</h3>
+        <h3>Redes social</h3>
+    </footer>
+    <div id="bola"></div>
+</body>
+</html>

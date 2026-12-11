@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pag1</title>
+</head>
+<body>
+    <hr> <!-- linha horizontal -->
+    <h1>outras formataçãos</h1>
+    <h2>código-fontes</h2>
+    <p>o comando <code>document.getElementById</code><br> <!--<br> corta linha-->
+    (é teste) é escrito em liguagem javascript. </p>
+    <pre> <!--tudo que fica dentro de <pre></pre> deixa o texto como foi digitado-->
+        <code> <!--tudo que fica dentro de <code></code> é exibido como código-->
+    num = int(input('digite um número'))
+    if num % 2 == 0:
+        print(f'o número {num} é par')
+    else:
+        print(f'o número {num} é impar')
+    print('fim do programa')
+        </code>
+    </pre> 
+    <h2>citação simples</h2>
+    <p>como eu diria:<q>o computador é um burro muito rapido</q> <!-- tudo que fica dentro de <q></q> fica entra aspas-->
+    </p>
+    <h2>citaçõa completas</h2>
+    <p>segundo Marcel Souza, no seu livro html, css e javascript:</p>
+    <a href="https://www.google.com.br/books/edition/DESENVOLVIMENTO_WEB_HTML_CSS_E_JAVASCRIP/FFbNEAAAQBAJ?hl=pt-BR&gbpv=1"
+     target="_blank" rel="noopener noreferrer"> <!--tudo que ficar dentro dentro de <a></a> vira link-->
+        <blockquote cite="https://www.google.com.br/books/edition/DESENVOLVIMENTO_WEB_HTML_CSS_E_JAVASCRIP/FFbNEAAAQBAJ?hl=pt-BR&gbpv=1"> <!--citação para o texto-->
+            <q>o futuro do desenvolverdor web está em suas mãos.</q>
+        </blockquote>
+    </a>
+    <h1>abreviação</h1>
+    <p>estou estudando <abbr title="HyperText Markup Language">HTML</abbr> e <!--tudo que fica dentro de <abbr></abbr> exibe uma abreviação-->
+    <abbr title="Cascading Style Sheets">CSS</abbr>. estou adorando!</p>
+    <h2>texto invertido</h2>
+    <p><bdo dir="rtl">este é um texto invertido</bdo> <!--inverte o texto-->
+    </p>
+    <hr>
+
+    <h1>AULA 08</h1>
+    <h1>trabalhar com lista</h1>
+    <h2>listas ordernadas</h2>
+    <ol type="1" start="1"> <!--1 A a I i  -->
+        <li>acordar</li> <!--lista-->
+        <li>tomar café</li>
+        <li>escovar os dentes</li>
+        <li>fazer execícios</li>
+        <li>tomar banhor</li>
+        <li>ir trabalhar</li>
+    </ol>
+    <h2>listas não ordernadas</h2>
+    <ul type= 'square'> <!--circle, disc e square-->
+        <li>biscoito</li>
+        <li>suco</li>
+        <li>ração</li>
+        <li>arroz</li>
+        <li>macarão</li>
+        <li>verdura</li>
+    </ul>
+     <hr>
+
+     <h1>AULA 9</h1>
+    <h2>linguagem favoritas</h2>
+    <ol>
+        <li>antigas</li>
+        <ol type="1">
+            <li>assembly</li>
+            <li>python</li>
+            <li>ruby</li>
+            <li>java</li>
+        </ol>
+        <li>novas</li>
+        <ul type="1">
+            <li>rust</li>
+            <li>go</li>
+            <li>dart</li>
+            <li>kotlin</li>
+        </ul>
+        
+    </ol>
+    <h2>meus jogos favoritos</h2>
+    <ol>
+        <li>jogos de psp2</li>
+            <ul type="disc">
+                <li>gta san andres</li>
+                <li>transformens</li>
+                <li>god of or</li>
+            </ul>
+        <li>jogos de xbox/li>
+            <ul type="disc">
+                <li>GTA V</li>
+                <li>Minicreft</li>
+                <li>forza horaizon</li>
+            </ul>   
+        <li>jogos de android</li>
+            <ul type="disc">
+                <li>frefire</li>
+                <li>blood strik</li>
+                <li>xadres</li>
+            </ul>
+    </ol>
+    <h2>lista de definição</h2>
+    <dl> <!--tudo dentro de <dl></dl> vai conter termos e suas definições-->
+        <dt>HTML</dt> <!--tudo dentro de <dt></dt> é termo-->
+        <dd>liguagem de marcação para a criação de conteúdo de um site</dd> <!--tudo dentro de <dd></dd> é definição-->
+        <dt>CSS</dt>
+        <dd>linguagem de estilo para a formatação de conteúdo de um site</dd>
+        <dt>Javascript</dt>
+        <dd>linguagem de programação para a criação de interatividade de um site
+        </dd>
+    </dl>
+    <hr>
+
+    <h1>AULA 10</h1>
+    
+    <h2>usando links externos</h2> <!-- o ideal de usar target="_blank" e rel=extenal" para um site que não é seu-->
+    <p>esse conteúdo vai tar no meu <a href="https://github.com/Whaine22" 
+        target="_blank" rel="external">Github</a></p> <!-- o atrget="_blank abrir em uma nova aba do navegador." -->
+    <p>acesse também o meu <a href="https://www.instagram.com/whaine_ofc/" 
+        target="_blank" rel="external">instagram</a></p> <!--descreve QUE TIPO de relação aquele link tem-->
+
+    <h2>usando links internos</h2>
+    <p>está aqui é aprimeira página do site, se você quiser, pode acessar também <br>
+    a minha <a href="pag2.html" target="_self">segunda pagina</a></p> <!--pagina do meu site interna rel para a proxima pagina-->
+    <p>esta pagina não tem patrocínio <a href="tag.html" rel="nofollow">link</a></p>
+    <p>essa é a <a href="link 3/pag3.html" target="_self">terceira página</a></p> <!-- nessa linha, foi usaso link3/ pq a pagina está em uma subpasta -->
+
+    <!--rel="nofollow" → geral (não confio / não endosso)
+    rel="sponsored" → link patrocinado
+    rel="ugc" → conteúdo gerado por usuário (comentários, fóruns)-->
+    <p>qualquer duvida sobre links tá no curso de links do <a href="https://www.youtube.com/watch?v=LeLnlT-ZKw8&t=188s" target="_blank" rel="external">guanabara</a></p>
+
+    <h2>links para downloads</h2>
+    <ul>
+        <li>visualizar as <a href="questão de biologia/Biologia Geral.pdf" target="_blank">questões de biologia</a> </li>
+        <li><a href="questão de biologia/Biologia Geral.pdf" download="questão.pdf" type="application/pdf">baixar questão de biologia</a></li>
+        <li><a href="questão de biologia/Bio.zip.zip" download="questão.zip" type="application/zip">questão de biologia pasta zipada</a></li>
+    </ul>
+    <!-- 
+    target="_blank" → abre em nova aba
+    target="_self" → abre na mesma aba (padrão)
+    download → força o download do arquivo
+    type="application/pdf" → informa que é um PDF
+    type="application/zip" → informa que é um arquivo zip
+    -->
+    <hr>
+    <h1>AULA 11</h1>
+    <h2>imagens dinamicas</h2>
+    <p>abrir esse site em vários dispositivos diferente <br>
+    ou simplesmente aumentar e diminuir do seu navegador <br>
+    se a foto do navegador ficar maior e dificil de visualizar <br>
+    a imagem ele vai ficar flexivel por causa nas outras imagens <br>
+    que vai acompanhando a tela foto G, M e P. todas são as mesmas <br>
+    </p>
+   
+    <picture>
+    <!-- Quando a tela tiver até 700px (celular), usa a imagem pequena -->
+    <source media="(max-width: 700px)" srcset="mídia/P-300x300.png" type="image/png">
+
+    <!-- Quando a tela tiver até 1000px (tablet), usa a imagem média -->
+    <source media="(max-width: 1000px)" srcset="mídia/M-700x700.png" type="image/png">
+
+    <!-- Se nenhuma das condições acima for atendida (telas grandes), usa essa imagem -->
+    <img src="mídia/G-1000x1000.png" alt="foto flexível">
+    </picture>
+
+    <h1>reprodução de áudios</h1>
+    <p>vamos aprender a reproduzir áudios no HTML</p>
+    <audio preload="auto" controls> <!--controls vai ser os controles de reprodução e autoplay vai produzi-lo -->
+    <!-- p preload="auto vai carregar todos os dados do áudio antes de reproduzi-lo -->
+        <source src="mídia/totality - Lish Grooves.mp3" type="audio/mpeg">
+        <!--if primeiro vai carregar "mpeg"-->
+        <source src="mídia/totality - Lish Grooves.mp3" type="audio/ogg">
+        <!--elif segundo vai carregar "ogg"-->
+        <source src="mídia/totality - Lish Grooves.mp3" type="audio/wav">
+        <!--elif terceiro vai carregar "wav"-->
+        <!--o "merg", "ogg" e "wav", são usados para carregar em divesos navegadores
+        diferente segindo essa or-->
+        <p>infelizmente seu navegador não suporta a reprodução de áudio.</p>
+        <a href="mídia/totality - Lish Grooves.mp3">clique aqui para baixar o áudio</a>
+        <!--else caso nãó reporduzar vai ter que baixar-->
+    </audio>
+
+    <h1>reprodução de vídeos</h1>
+    <p>vamos aprender a reproduzir vídeos no HTML</p>
+
+    <video width="500" poster="mídia/limoes-capa.png" controls autoplay loop>
+        <source src="mídia/flor-720p60 30Fps.webm" type="video/webm">
+        <source src="mídia/flor720p60 30Fps.mp4" type="video/mp4">
+        <source src="mídia/flor-1080 30Fps.ogv" type="video/ogg">
+        <source src="mídia/flor-1920_1080_30fps.mp4" type="video/mp4">
+        <p>infelizmente seu navegador não suporta a reprodução de vídeo.</p>
+        <a href="mídia/flor-1920_1080_30fps.mp4"> clique para baixar o vídeo</a>
+    </video>
+
+    <h1>reprodução de vídeos externos</h1>
+    <p>vamos aprender a reproduzir vídeos externos no HTML</p>
+    <iframe width="500" height="315" src="https://www.youtube.com/embed/3hng-hmSv2Y?si=ilcV5qSccBe9r6lF" 
+    title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; 
+    gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p>vimeo é uma hospedeira de vídeos e ele fala aqui em cima </p>
+
+
+</body>
+</html>

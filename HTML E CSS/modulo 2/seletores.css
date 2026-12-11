@@ -1,0 +1,47 @@
+@charset "UTF-8";
+
+/*
+    em HTML é id => em CSS é #
+    em CSS é id => em HTML é . */
+
+body {
+    background-color: rgb(214, 174, 251);
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+h1 {
+    color: rgb(148, 51, 239);
+}
+
+h1#principal {
+    color: white;
+    border-radius: 10px;
+    background-color: rgb(29, 2, 55);
+    text-align: center;
+}
+h1#secundario {
+    background-color: rgb(29, 2, 55);
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+h2 {
+    color: rgb(73, 8, 135);
+}
+
+.basico {
+    color: rgb(71, 71, 152);
+}
+
+.intermediario {
+    color: rgb(152, 71, 71)
+}
+
+.avançado {
+    color: rgb(71, 152, 83)
+}
+
+.destaque {
+    background-color: rgba(189, 189, 93, 0.632);
+}
