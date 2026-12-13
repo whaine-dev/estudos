@@ -24,3 +24,4 @@ public class exe01{
       System.out.printf("%d\n", bus);
     }
   }
+}
