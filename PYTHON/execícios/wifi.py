@@ -1,9 +1,9 @@
 import qrcode
 from PIL import Image
 
-ssid = "SIDRAKE(VENTURA.NET)_...5G"
-password = "180202Swlu@#"
-security = "WPA"
+ssid = "nomexxxxx"
+password = "xxxxxxx"
+security = "xx"
 
 wifi_data = f"WIFI:T:{security};S:{ssid};P:{password};;"
 
