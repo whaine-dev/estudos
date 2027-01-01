@@ -12,6 +12,7 @@ Os conteúdos estão organizados em pastas de acordo com cada linguagem, tecnolo
 - **HTML e CSS:** estruturação e estilização de páginas web.
 - **Java:** programação orientada a objetos e conceitos da linguagem.
 - **Python:** fundamentos da linguagem e exercícios de programação.
+- **Rust:** lógica de programação em rust e fundamentos basíco.
 
 ## 🎯 Objetivo
 
